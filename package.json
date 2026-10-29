@@ -1,0 +1,29 @@
+{
+  "name": "vipli-invoice-fees-automation",
+  "version": "1.0.0",
+  "description": "Playwright JavaScript automation framework for VIPLI Invoice Fees and Charges (Admin Fee & Policy Fee)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node node_modules/@playwright/test/cli.js test",
+    "test:acceptance": "node node_modules/@playwright/test/cli.js test tests/acceptance",
+    "test:e2e": "node node_modules/@playwright/test/cli.js test tests/e2e",
+    "test:headed": "node node_modules/@playwright/test/cli.js test --headed",
+    "test:head": "node node_modules/@playwright/test/cli.js test --headed",
+    "test:ui": "node node_modules/@playwright/test/cli.js test --ui",
+    "test:debug": "node node_modules/@playwright/test/cli.js test --debug",
+    "test:report": "node node_modules/@playwright/test/cli.js show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "javascript",
+    "vipli",
+    "invoice-fees"
+  ],
+  "author": "VIPLI QA Automation Team",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.7"
+  }
+}
