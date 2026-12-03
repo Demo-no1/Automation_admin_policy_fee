@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "node node_modules/@playwright/test/cli.js test",
-   "test:acceptance": "node node_modules/@playwright/test/cli.js test tests/acceptance --config=playwright.conf",
+"test:acceptance": "node node_modules/@playwright/test/cli.js test tests/acceptance"
     "test:e2e": "node node_modules/@playwright/test/cli.js test tests/e2e",
     "test:headed": "node node_modules/@playwright/test/cli.js test --headed",
     "test:head": "node node_modules/@playwright/test/cli.js test --headed",
