@@ -1,4 +1,5 @@
 
+
 pipeline {
     agent any
 
@@ -6,6 +7,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Getting Playwright project from GitHub'
+                checkout scm
             }
         }
 
@@ -30,8 +32,18 @@ pipeline {
 
     post {
         always {
+            publishHTML(target: [
+                reportDir: 'playwright-report',
+                reportFiles: 'index.html',
+                reportName: 'Playwright HTML Report',
+                keepAll: true,
+                alwaysLinkToLastBuild: true,
+                allowMissing: true
+            ])
+
             archiveArtifacts artifacts: 'playwright-report/**, test-results/**',
                              allowEmptyArchive: true
         }
     }
 }
+
