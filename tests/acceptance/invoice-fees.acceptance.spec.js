@@ -195,7 +195,7 @@ test.describe('Feature: Update Fees and Charges in Invoice', () => {
       hasConfiguredFees: true,
     });
 
-    await page.pause();
+    // await page.pause();
 
     await policyPage.openPolicy(invoiceTestData.policyId);
     await policyPage.clickCreateInvoice();
