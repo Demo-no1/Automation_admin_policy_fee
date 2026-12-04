@@ -24,7 +24,7 @@ pipeline {
 
         stage('Run Playwright Tests') {
             steps {
-                bat 'npm run test:acceptance'
+                bat 'npx playwright test'
             }
         }
     }
@@ -45,5 +45,3 @@ pipeline {
         }
     }
 }
-
-
